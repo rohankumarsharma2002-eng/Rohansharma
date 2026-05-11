@@ -1,2 +1,477 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+######    Q4      #########
+username=input('input your username : ')
+password= input('input your password : ')
+if username=="admin":
+    if password=='ad123':
+        print('Access Granted: Faculty Dashboard')
+    else:
+        print('Invalid Credentials. Please try again')
+
+if username=='student':
+    if password=='st2026':
+        print("Access Granted and Practice Questions")
+    else:
+        print('Invalid Credentials. Please try again')
+
+
+###########       Q5      ################
+total_purchase_amount = float(input("Enter total purchase amount: "))
+
+if total_purchase_amount > 5000:
+    membership = input("Do you have a membership card? (yes/no): ")
+
+    if membership.lower() == "yes":
+        discount = total_purchase_amount * 0.30
+        final_bill = total_purchase_amount - discount
+
+        print("PREMIUM CUSTOMER RESULTS")
+        print("Total Saved:", discount)
+        print("Final Bill:", final_bill)
+
+    else:
+        print("FINAL BILL (NO DISCOUNT)")
+        print("Total:", total_purchase_amount)
+        print("Discount: 0")
+
+else:
+    print("FINAL BILL (NO DISCOUNT)")
+    print("Total:", total_purchase_amount)
+    print("Discount: 0")
+
+
+########     Q6       ###############
+print("Welcome to the Magic Forest")
+
+# Stage 1
+direction = input("Go NORTH or SOUTH? ").lower()
+
+if direction == "north":
+
+    # Stage 2
+    choice = input("Cross the RIVER or FOLLOW THE PATH? ").lower()
+
+    if choice == "river":
+        print("Cross the River. END.")
+
+    elif choice == "follow the path":
+
+        # Stage 3
+        creature = input("Choose FAIRY, OGRE, or ELF: ").lower()
+
+        if creature == "elf":
+            print("YOU WIN!")
+
+        elif creature == "fairy":
+            print("GAME OVER")
+
+        elif creature == "ogre":
+            print("GAME OVER")
+
+        else:
+            print("Invalid choice")
+
+    else:
+        print("Invalid choice")
+
+else:
+    print("GAME OVER")
+
+
+
+###############      Q7        #################
+light = input("Enter traffic light color (red/yellow/green): ").lower()
+
+if light == "red":
+    print("STOP")
+
+elif light == "yellow":
+    print("GET READY")
+
+elif light == "green":
+    print("GO")
+
+else:
+    print("Invalid traffic light color")
+
+
+
+
+
+###############      Q8        #################
+number = int(input("Enter a number (1-4): "))
+
+match number:
+    case 1:
+        print("spring")
+
+    case 2:
+        print("summer")
+
+    case 3:
+        print("autumn")
+
+    case 4:
+        print("winter")
+
+    case _:
+        print("unknown")
+
+
+
+
+
+###############      Q9       #################
+age = int(input("Enter age: "))
+income = int(input("Enter monthly income: "))
+credit_score = int(input("Enter credit score: "))
+
+approved = True
+
+if age < 21 or age > 60:
+    print("Loan not approved: Age condition failed")
+    approved = False
+
+if income < 30000:
+    print("Loan not approved: Income condition failed")
+    approved = False
+
+if credit_score < 700:
+    print("Loan not approved: Credit score condition failed")
+    approved = False
+
+if approved:
+    print('loan approved')
+
+
+
+
+
+###############      Q10        #################
+weight = float(input("Enter your weight in kg: "))
+height = float(input("Enter your height in meters: "))
+
+bmi = weight / (height ** 2)
+
+if bmi < 18.5:
+    status = "Underweight"
+
+elif bmi <= 25:
+    status = "Normal weight"
+
+elif bmi <= 30:
+    status = "Overweight"
+
+else:
+    status = "Obese"
+
+print("Weight:", weight)
+print("Height:", height)
+print("BMI:", round(bmi, 1), status)
+
+
+
+###############      Q11       #################
+age = int(input("Enter your age: "))
+membership = input("Do you have a membership card? (yes/no): ").lower()
+
+if age < 12:
+    ticket_price = 0
+
+elif age <= 60:
+    if membership == "yes":
+        ticket_price = 150
+    else:
+        ticket_price = 200
+
+else:
+    ticket_price = 100
+
+print("Ticket Price: Rs.", ticket_price)
+
+
+
+
+###############      Q12        #################
+salary = float(input("Enter your salary: "))
+years = int(input("Enter years of service: "))
+
+if years > 5:
+    bonus = salary * 0.05
+else:
+    bonus = 0
+
+net_bonus = salary + bonus
+
+print("Bonus Amount:", bonus)
+print("Net Amount:", net_bonus)
+
+
+
+
+
+
+###############      Q13        #################
+radius = float(input("Enter the radius of the circle: "))
+
+area = 3.14 * radius * radius
+
+print("Area of the circle =", area)
+
+
+
+
+
+
+
+###############      Q14        #################
+age = int(input("Enter age: "))
+gender = input("Enter gender (M/F): ")
+
+if age >= 18 and age < 30:
+    if gender == 'M':
+        print("Wage/day = 700")
+    elif gender == 'F':
+        print("Wage/day = 750")
+
+elif age >= 30 and age <= 40:
+    if gender == 'M':
+        print("Wage/day = 800")
+    elif gender == 'F':
+        print("Wage/day = 850")
+
+else:
+    print("Invalid age")
+
+
+
+
+###############      Q15        #################
+num = int(input("Enter a number: "))
+
+if num % 3 == 0 and num % 5 == 0:
+    print("Fizz Buzz")
+elif num % 3 == 0:
+    print("Fizz")
+elif num % 5 == 0:
+    print("Buzz")
+else:
+    print(num)
+
+
+
+###############      Q16        #################
+units = int(input("Enter electricity usage: "))
+
+if units < 100:
+    bill = units * 5
+
+elif units <= 300:
+    bill = (100 * 5) + ((units - 100) * 8)
+
+else:
+    bill = (100 * 5) + (200 * 8) + ((units - 300) * 10)
+
+print("Total Bill =", bill)
+
+
+
+
+
+
+###############      Q17        #################
+player1 = input("Player 1 (rock/paper/scissors): ")
+player2 = input("Player 2 (rock/paper/scissors): ")
+
+if player1 == player2:
+    print("It's a tie")
+
+elif (player1 == "rock" and player2 == "scissors") or \
+     (player1 == "paper" and player2 == "rock") or \
+     (player1 == "scissors" and player2 == "paper"):
+    print("Player 1 wins")
+
+else:
+    print("Player 2 wins")
+
+
+
+
+
+
+###############      Q18       #################
+num = int(input("Enter a number: "))
+
+if num > 0:
+    print("Positive number")
+
+    if num % 2 == 0:
+        print("Even number")
+    else:
+        print("Odd number")
+
+else:
+    print("Number is not positive")
+
+
+
+
+
+
+###############      Q19        #################
+amount = float(input("Enter total amount: "))
+is_member = input("Are you a member? (True/False): ")
+
+if amount > 1000 and is_member == "True":
+    discount = amount * 0.20
+
+elif amount > 1000 and is_member == "False":
+    discount = amount * 0.10
+
+else:
+    discount = 0
+
+final_amount = amount - discount
+
+print("Final Amount =", final_amount)
+
+
+
+
+
+
+###############      Q20       #################
+earth_weight = float(input("Enter your Earth weight: "))
+planet = int(input("Enter planet number (1-7): "))
+
+if planet == 1:
+    weight = earth_weight * 0.38
+    print("Weight on Mercury =", weight)
+
+elif planet == 2:
+    weight = earth_weight * 0.91
+    print("Weight on Venus =", weight)
+
+elif planet == 3:
+    weight = earth_weight * 0.38
+    print("Weight on Mars =", weight)
+
+elif planet == 4:
+    weight = earth_weight * 2.53
+    print("Weight on Jupiter =", weight)
+
+elif planet == 5:
+    weight = earth_weight * 1.07
+    print("Weight on Saturn =", weight)
+
+elif planet == 6:
+    weight = earth_weight * 0.89
+    print("Weight on Uranus =", weight)
+
+elif planet == 7:
+    weight = earth_weight * 1.14
+    print("Weight on Neptune =", weight)
+
+else:
+    print("Invalid planet number")
+
+
+
+
+
+###############      Q21         #################
+sub1 = float(input("Enter marks of subject 1: "))
+sub2 = float(input("Enter marks of subject 2: "))
+sub3 = float(input("Enter marks of subject 3: "))
+sub4 = float(input("Enter marks of subject 4: "))
+
+total = sub1 + sub2 + sub3 + sub4
+percentage = total / 4
+
+print("Total Marks =", total)
+print("Percentage =", percentage)
+
+if percentage > 70:
+    print("Grade: Distinction")
+
+elif percentage > 60:
+    print("Grade: First")
+
+elif percentage > 40:
+    print("Grade: Pass")
+
+else:
+    print("Grade: Fail")
+
+
+
+
+
+###############      Q22        #################
+balance = 5000
+correct_pin = 123
+
+pin = int(input("Enter your PIN: "))
+
+if pin == correct_pin:
+
+    print("\nATM MENU")
+    print("1. Withdraw")
+    print("2. Check Balance")
+    print("3. Exit")
+
+    choice = int(input("Enter your choice: "))
+
+    if choice == 1:
+        amount = float(input("Enter amount to withdraw: "))
+
+        if amount <= balance:
+            balance -= amount
+            print("Withdrawal successful")
+            print("Remaining balance =", balance)
+        else:
+            print("Insufficient balance")
+
+    elif choice == 2:
+        print("Current balance =", balance)
+
+    elif choice == 3:
+        print("Thank you for visiting")
+
+    else:
+        print("Invalid option")
+
+else:
+    print("Wrong PIN")
+
+
+
+
+###############      Q23       #################
+first_name = input("Enter first name: ")
+last_name = input("Enter last name: ")
+email = input("Enter email: ")
+re_email = input("Re-enter email: ")
+password = input("Enter password: ")
+
+# First Name Validation
+if first_name == "" or not first_name.isalpha():
+    print("Invalid First Name")
+
+# Last Name Validation
+elif last_name == "" or not last_name.isalpha():
+    print("Invalid Last Name")
+
+# Email Validation
+elif "@" not in email or "." not in email:
+    print("Invalid Email")
+
+# Re-email Validation
+elif email != re_email:
+    print("Emails do not match")
+
+# Password Validation
+elif len(password) < 6:
+    print("Password must be at least 6 characters")
+
+else:
+    print("Account Created Successfully")
